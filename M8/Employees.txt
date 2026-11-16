@@ -1,0 +1,8 @@
+Goodrich
+40000
+Harper
+50000
+College
+75000
+Luna
+120000

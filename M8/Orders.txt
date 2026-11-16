@@ -1,0 +1,12 @@
+Rubber Ducks
+99
+2
+Soap
+50
+4
+Shampoo
+40
+8
+Conditioner
+24
+6
