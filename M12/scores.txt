@@ -1,0 +1,10 @@
+Goodrich,88
+Johnson,92
+Williams,75
+Luna,64
+Jones,99
+Garcia,81
+Miller,57
+Davis,90
+Rodriguez,73
+Martinez,85

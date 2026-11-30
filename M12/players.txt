@@ -1,0 +1,10 @@
+Judge,0.311
+Ohtani,0.304
+Betts,0.289
+Freeman,0.331
+Soto,0.288
+Acuna,0.337
+Trout,0.283
+Alvarez,0.276
+Turner,0.298
+Harper,0.285
