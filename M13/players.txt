@@ -1,0 +1,10 @@
+Goodrich,0.267
+Goodrich Jr,0.300
+Richard Goodrich,0.312
+Rich Goodrich,0.285
+Richie Goodrich,0.254
+Rick Goodrich,0.331
+Ricky Goodrich,0.276
+Dick Goodrich,0.243
+R. Goodrich,0.298
+Richard G. Goodrich,0.319
