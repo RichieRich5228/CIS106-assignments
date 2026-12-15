@@ -1,0 +1,5 @@
+Quantity:                    100
+Price:                   $125.00
+Discount amount:       $1,875.00
+Discounted price:     $10,625.00
+
